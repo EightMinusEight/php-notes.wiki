@@ -1,4 +1,4 @@
-
+[<= Back](https://github.com/EightMinusEight/php-notes/wiki)
 
 
 # Useful Code Samples
