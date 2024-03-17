@@ -7,6 +7,8 @@
 ##### Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
+[other](#Latest of Many)
+[moon](### Use DB Transactions)
 ...snip...    
 
 ## Headers
@@ -30,8 +32,6 @@ public function user()
 }
 ```
 
-
-<a name="headers"/>
 
 
 
