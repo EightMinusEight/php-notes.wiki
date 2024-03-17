@@ -5,19 +5,11 @@
 
 
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-[Latest of Many](#Latest-of-Many)
-[Moon](#Use)
-...snip...    
 
-
-
-- [DB Models and Eloquent](#db-models-and-eloquent)
-  - [Eloquent](#eloquent)
-      - [Default model](#default-model)
-      - [Latest of Many](#latest-of-many)
-      - [Cascading Deletion of Children -  Deleting Manually with DB Transactions](#cascading-deletion-of-children----deleting-manually-with-db-transactions)
+- [Eloquent](#eloquent)
+    - [Default model](#default-model)
+    - [Latest of Many](#latest-of-many)
+    - [Cascading Deletion of Children -  Deleting Manually with DB Transactions](#cascading-deletion-of-children----deleting-manually-with-db-transactions)
     - [Eloquent scopes inside of other relationships](#eloquent-scopes-inside-of-other-relationships)
     - [Automatic Column Value When Creating Records](#automatic-column-value-when-creating-records)
     - [Grouping by First Letter](#grouping-by-first-letter)
