@@ -7,10 +7,11 @@
 ##### Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
-[Other](#Latest of Many)
+[Latest of Many](#Latest-of-Many)
 [Moon](#Use)
 ...snip...    
 
+# Headers
 
 
 ## Eloquent
@@ -561,4 +562,3 @@ If you have a many-to-many relationship, and you add an extra column to the pivo
       })->get();
 ```
 
-# Headers
