@@ -14,8 +14,6 @@
 
 
 - [DB Models and Eloquent](#db-models-and-eloquent)
-        - [Table of Contents](#table-of-contents)
-- [Headers](#headers)
   - [Eloquent](#eloquent)
       - [Default model](#default-model)
       - [Latest of Many](#latest-of-many)
