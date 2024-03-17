@@ -11,7 +11,7 @@
 [Moon](#UseDBTransactions)
 ...snip...    
 
-## Headers
+
 
 ## Eloquent
 
@@ -561,4 +561,4 @@ If you have a many-to-many relationship, and you add an extra column to the pivo
       })->get();
 ```
 
-
+# Headers
