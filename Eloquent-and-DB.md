@@ -1,6 +1,6 @@
 [<= Back](https://github.com/EightMinusEight/php-notes/wiki)
 
-## Eloquent
+# Eloquent
 
 
 Models should contain only Laravel native things (relations, scopes...) and database-related code.
