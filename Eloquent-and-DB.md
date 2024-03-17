@@ -8,7 +8,7 @@
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
-<a name="headers"/>
+
 ## Headers
 
 ## Eloquent
@@ -31,7 +31,7 @@ public function user()
 ```
 
 
-
+<a name="headers"/>
 
 
 
