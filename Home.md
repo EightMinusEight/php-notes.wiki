@@ -5,6 +5,6 @@ Welcome to the php-notes wiki!
 
 [Views and Blade](https://github.com/EightMinusEight/php-notes/wiki/Blade-and-Views)
 
-Livewire 3
+[Livewire 3](https://github.com/EightMinusEight/php-notes/wiki/Livewire-3)
 
 
