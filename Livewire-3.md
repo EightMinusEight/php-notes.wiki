@@ -41,9 +41,22 @@ class CreatePost extends Component
 
 
 
+#### Using Computed Properties with a cache
 
+```PHP
+#[Computed(cache: true, key: 'home-recent')]
+public function recent(): Collection
+{
+    return Article::active()
+        ->latest()
+        ->limit(6)
+        ->get();
+}
+```
 
+With this in place, you can now clear using the key like this:
 
+`Cache::forget('home-recent');`
 
 
 
