@@ -101,40 +101,7 @@ You can use the `when()` or `unless()` methods in your MailMessage notifications
 
 
 
-
-
-
-# Other
-
-
-
-
-
-
-
-
-
-## Schedule Laravel job based on time zone
-
-Do you know you can schedule laravel job based on time zone
-
-Setting Timezone for One Command:
-
-```php
-    $schedule->command('reportg:generate')
-             ->timezone('America/New_York') 
-             ->at('2:00');
-```
-
-If you are repeatedly assigning the same timezone to all of your schedule tasks, you may wish to define a `scheduleTimezone` method in you `app\Console\Kernel` class:
-
-```php
-    protected function scheduleTimezone()
-    {
-         return 'America/Chicago'; 
-    }
-```
-
+# Arrays
 
 
 ## Unset values fromo deeply-nested arrays
@@ -175,6 +142,41 @@ In the example below, if either `request`, `user` or `name` are missing then you
     $value = data_get($payload, 'request.user.name', 'John')
 ```
 
+
+
+
+
+
+# Other
+
+
+
+
+
+
+
+
+
+### Schedule Laravel job based on time zone
+
+Do you know you can schedule laravel job based on time zone
+
+Setting Timezone for One Command:
+
+```php
+    $schedule->command('reportg:generate')
+             ->timezone('America/New_York') 
+             ->at('2:00');
+```
+
+If you are repeatedly assigning the same timezone to all of your schedule tasks, you may wish to define a `scheduleTimezone` method in you `app\Console\Kernel` class:
+
+```php
+    protected function scheduleTimezone()
+    {
+         return 'America/Chicago'; 
+    }
+```
 
 ## Customize how your exceptions are rendered
 
