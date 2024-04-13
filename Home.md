@@ -8,3 +8,7 @@ Welcome to the php-notes wiki!
 [Laravel General](https://github.com/EightMinusEight/php-notes/wiki/Laravel-General)
 
 [Livewire 3](https://github.com/EightMinusEight/php-notes/wiki/Livewire-3)
+
+[Mail](https://github.com/EightMinusEight/php-notes/wiki/Mail)
+
+[Loggind and Debug](https://github.com/EightMinusEight/php-notes/wiki/Mail)
