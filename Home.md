@@ -9,6 +9,6 @@ Welcome to the php-notes wiki!
 
 [Livewire 3](https://github.com/EightMinusEight/php-notes/wiki/Livewire-3)
 
-[Mail](https://github.com/EightMinusEight/php-notes/wiki/Mail)
+[Logging and Debug](https://github.com/EightMinusEight/php-notes/wiki/Logging-and-Debugging)
 
-[Loggind and Debug](https://github.com/EightMinusEight/php-notes/wiki/Mail)
+[Mail](https://github.com/EightMinusEight/php-notes/wiki/Mail)
