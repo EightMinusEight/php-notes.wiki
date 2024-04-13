@@ -24,4 +24,10 @@ You can use the `readStream` and `writeStream` to copy a file (or all files from
     }
 ```
 
+## Preserve uploaded file names in Laravel
+
+```php
+$request->file('upload')->storeAs('uploads', $request->file('upload')->getClientOriginalName())
+```
+
 
