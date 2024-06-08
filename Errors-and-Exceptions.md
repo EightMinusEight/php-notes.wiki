@@ -57,6 +57,8 @@ If you're using Alpine, you can place this piece of code into the init() method 
 
 ## Alternate Method Scroll to the First Error Message with Livewire 3.x
 
+From: 
+[https://www.amitmerchant.com/scroll-to-validation-error-in-laravel-using-alpinejs/](https://www.amitmerchant.com/scroll-to-validation-error-in-laravel-using-alpinejs/)
 
 So, what you can do is, you can add a x-init directive on the error message container and then call a method that will scroll the page to the error message container if the error message container is visible on the page.
 
