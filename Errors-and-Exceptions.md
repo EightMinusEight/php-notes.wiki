@@ -53,3 +53,20 @@ If you're using Alpine, you can place this piece of code into the init() method 
     }
 }">
 ```
+
+
+## Alternate Method Scroll to the First Error Message with Livewire 3.x
+
+
+So, what you can do is, you can add a x-init directive on the error message container and then call a method that will scroll the page to the error message container if the error message container is visible on the page.
+
+@error('name')
+    <div 
+        class="alert alert-danger"
+        x-init="$el.closest('form').scrollIntoView()"
+    >
+        {{ $message }}
+    </div>
+@enderror
+COPY
+The code in the x-init directive will scroll the page to the nearest form element if the error message container is visible on the page. This way, the user will be able to see all the validation errors even if they are not in the viewport.
