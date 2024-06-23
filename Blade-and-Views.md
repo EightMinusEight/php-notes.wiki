@@ -2,6 +2,22 @@
 
 # Blade and Views
 
+### Conditional Classes with error variable
+
+```php
+<input
+    wire:model.blur="form.username"
+    @class([
+        'px-3'
+       'border border-slate-300' => $errors->missing('form.username'),
+       'border-2 border-red-500' => $errors->has('form.username'),
+    ])
+>
+
+```
+
+
+
 ### $loop variable in foreach
 
 Inside of foreach loop, check if current entry is first/last by just using `$loop` variable.
