@@ -91,8 +91,25 @@ In the example below, if either `request`, `user` or `name` are missing then you
     $value = data_get($payload, 'request.user.name', 'John')
 ```
 
+### data_fill()
+I love this one. The data_fill function fills in missing data in an array or object using "dot" notation. This is useful for setting default values.
 
+```php
+$data = ['product' => ['name' => 'Desk']];
+data_fill($data, 'product.price', 100);
 
+print_r($data); // Outputs: ['product' => ['name' => 'Desk', 'price' => 100]]
+```
+
+### data_get()
+The data_get function retrieves a value from a nested array or object using "dot" notation. This is useful for accessing deeply nested data structures.
+
+```php
+$data = ['product' => ['name' => 'Desk', 'price' => 100]];
+$name = data_get($data, 'product.name');
+
+echo $name; // Outputs: Desk
+```
 
 
 
