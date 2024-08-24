@@ -1,5 +1,19 @@
 [<= Back](https://github.com/EightMinusEight/php-notes/wiki)
 
+
+
+- [Blade and Views](#blade-and-views)
+    - [Conditional Classes with error variable](#conditional-classes-with-error-variable)
+    - [$loop variable in foreach](#loop-variable-in-foreach)
+    - [Cleanup loops](#cleanup-loops)
+    - [Checked blade directive](#checked-blade-directive)
+    - [Selected blade directive](#selected-blade-directive)
+    - [Calculate Sum with Pagination](#calculate-sum-with-pagination)
+
+
+
+
+
 # Blade and Views
 
 ### Conditional Classes with error variable
