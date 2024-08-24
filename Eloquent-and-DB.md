@@ -1,5 +1,37 @@
 [<= Back](https://github.com/EightMinusEight/php-notes/wiki)
 
+
+- [Eloquent](#eloquent)
+      - [Default model](#default-model)
+      - [Latest of Many](#latest-of-many)
+      - [Cascading Deletion of Children -  Deleting Manually with DB Transactions](#cascading-deletion-of-children----deleting-manually-with-db-transactions)
+    - [Eloquent scopes inside of other relationships](#eloquent-scopes-inside-of-other-relationships)
+    - [Automatic Column Value When Creating Records](#automatic-column-value-when-creating-records)
+    - [Grouping by First Letter](#grouping-by-first-letter)
+    - [Sub-selects in Laravel Way](#sub-selects-in-laravel-way)
+    - [Use DB Transactions](#use-db-transactions)
+    - [Reduce Memory](#reduce-memory)
+    - [Order JSON column attribute](#order-json-column-attribute)
+    - [Directly convert created\_at date to human readable format](#directly-convert-created_at-date-to-human-readable-format)
+    - [Ordering by an Eloquent Accessor](#ordering-by-an-eloquent-accessor)
+    - [Laravel Scout with database driver](#laravel-scout-with-database-driver)
+    - [Make use of the value method on the query builder](#make-use-of-the-value-method-on-the-query-builder)
+    - [Return the primary keys from models collection](#return-the-primary-keys-from-models-collection)
+    - [Use Model Events or Observers to Recaalculate Stuff](#use-model-events-or-observers-to-recaalculate-stuff)
+    - [How to Check Query Execution Time in Laravel](#how-to-check-query-execution-time-in-laravel)
+- [Model Relations](#model-relations)
+  - [JSON Where Clauses](#json-where-clauses)
+  - [Get the newest (or oldest) item of another relation](#get-the-newest-or-oldest-item-of-another-relation)
+  - [Raw DB Queries: havingRaw()](#raw-db-queries-havingraw)
+  - [Default model](#default-model-1)
+  - [Extra Filter Query on Relationships](#extra-filter-query-on-relationships)
+  - [Load Relationships Always, but Dynamically](#load-relationships-always-but-dynamically)
+  - [Filter hasMany relationships](#filter-hasmany-relationships)
+  - [Filter by many-to-many relationship pivot column](#filter-by-many-to-many-relationship-pivot-column)
+  - [You can add conditions to your relationships](#you-can-add-conditions-to-your-relationships)
+  - [\`whereHas()\` multiple connections](#wherehas-multiple-connections)
+
+
 # Eloquent
 
 
