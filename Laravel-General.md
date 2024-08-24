@@ -1,6 +1,21 @@
 [<= Back](https://github.com/EightMinusEight/php-notes/wiki)
 
 
+
+- [Useful Code Samples](#useful-code-samples)
+- [Architecture](#architecture)
+    - [Business logic should be in service class](#business-logic-should-be-in-service-class)
+- [Arrays](#arrays)
+  - [Unset values fromo deeply-nested arrays](#unset-values-fromo-deeply-nested-arrays)
+  - [Dealing with deeply-nested arrays](#dealing-with-deeply-nested-arrays)
+    - [data\_fill()](#data_fill)
+    - [data\_get()](#data_get)
+- [Other](#other)
+  - [Customize how your exceptions are rendered](#customize-how-your-exceptions-are-rendered)
+  - [Use through instead of map when using pagination](#use-through-instead-of-map-when-using-pagination)
+
+
+
 # Useful Code Samples
 
 
