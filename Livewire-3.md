@@ -1,5 +1,11 @@
 [<= Back](https://github.com/EightMinusEight/php-notes/wiki)
 
+- [Livewire 3](#livewire-3)
+      - [Sharing additional data with the view](#sharing-additional-data-with-the-view)
+      - [Using Computed Properties with a cache](#using-computed-properties-with-a-cache)
+
+
+
 # Livewire 3
 
 
